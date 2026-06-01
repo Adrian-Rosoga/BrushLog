@@ -1,0 +1,1 @@
+& "c:/# PROJECTS #2/Toothbrush Checker/.venv/Scripts/python.exe" -m toothbrush_checker dashboard

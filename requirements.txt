@@ -1,0 +1,6 @@
+bleak>=0.22.0
+rich>=13.7.0
+click>=8.1.0
+pandas>=2.1.0
+matplotlib>=3.8.0
+dash>=2.17.0
